@@ -2,6 +2,15 @@
   "lastSyncedAt": null,
   "posts": [
     {
+      "id": "urn:li:activity:7533434812800524288",
+      "postedAt": "2026-12-01T07:40:23.821Z",
+      "text": "Hello December 🎄 \n\nHappy New Month! 💫",
+      "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:activity:7533434812800524288",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7533434812800524288/",
+      "repost": false,
+      "image": "/linkedin/post-urn-li-activity-7533434812800524288.jpg"
+    },
+    {
       "id": "urn:li:activity:7532047129133944832",
       "postedAt": "2026-11-27T11:46:14.253Z",
       "text": "Allow him to reintroduce himself Gabriel Rumwaya ✨ \n\nKenyatta University Rice University The Lemelson Foundation MedTech Kenyatta University",
@@ -69,16 +78,6 @@
       "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7532024633924022272/",
       "repost": false,
       "image": "/linkedin/post-urn-li-activity-7532024633924022272.jpg",
-      "video": true
-    },
-    {
-      "id": "urn:li:activity:7532021279713816576",
-      "postedAt": "2026-11-27T10:03:31.271Z",
-      "text": "Allow him to reintroduce himself Lucas Nyongesa ✨ \n\nKenyatta University Rice University MedTech Kenyatta University The Lemelson Foundation",
-      "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:activity:7532021279713816576",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7532021279713816576/",
-      "repost": false,
-      "image": "/linkedin/post-urn-li-activity-7532021279713816576.jpg",
       "video": true
     }
   ],
