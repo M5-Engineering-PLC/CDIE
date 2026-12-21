@@ -2,6 +2,15 @@
   "lastSyncedAt": null,
   "posts": [
     {
+      "id": "urn:li:activity:7540683783591661568",
+      "postedAt": "2026-12-21T07:45:13.137Z",
+      "text": "As 2026 comes to a close, the CDIE team at Kenyatta University is filled with gratitude. 💙\n\nThis year brought new cohorts and new innovations.  \n\nTo every student, mentor, partner and supporter who shared this journey with us, we thank you. Your energy, your belief, and your commitment to what's possible means everything.\n\nWe'll be out of the office until January 5th, recharging for the year ahead. But if 2026 showed us anything, it's that 2027 promises to be a year of impact. 🚀\nTwo workshops we're excited to launch in Q1:\n🖨️ 3D Printing Workshop → https://lnkd.in/d_nkx5xG\n🤖 AI Masterclass → https://lnkd.in/dgNqBzT4\n\nFrom all of us at CDIE and the Invention Education program at KU, happy holidays. See you in the new year. ✨\nKenyatta University Rice University The Lemelson Foundation MedTech Kenyatta University",
+      "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:activity:7540683783591661568",
+      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7540683783591661568/",
+      "repost": false,
+      "image": "/linkedin/post-urn-li-activity-7540683783591661568.jpg"
+    },
+    {
       "id": "urn:li:activity:7539629058662412289",
       "postedAt": "2026-12-18T09:54:07.118Z",
       "text": "Issue 9 is out!  \nInside: we welcome our pan-African MDI Cohort 2, We celebrate Team KMC-VEST's first place on the global Rice360 stage. And we look back on a semester of design challenges, industry immersion, and partnerships, \n\nHave a read 📖",
@@ -63,15 +72,6 @@
       "repost": false,
       "image": "/linkedin/post-urn-li-activity-7533794941228150784.jpg",
       "video": true
-    },
-    {
-      "id": "urn:li:activity:7533434812800524288",
-      "postedAt": "2026-12-01T07:40:23.821Z",
-      "text": "Hello December 🎄 \n\nHappy New Month! 💫",
-      "embedUrl": "https://www.linkedin.com/embed/feed/update/urn:li:activity:7533434812800524288",
-      "permalink": "https://www.linkedin.com/feed/update/urn:li:activity:7533434812800524288/",
-      "repost": false,
-      "image": "/linkedin/post-urn-li-activity-7533434812800524288.jpg"
     }
   ],
   "eventImages": {
@@ -104,6 +104,14 @@
       "kind": "Event",
       "link": "https://www.linkedin.com/feed/update/urn:li:activity:7538186925317189632/",
       "image": "/linkedin/post-urn-li-activity-7538186925317189632.jpg"
+    },
+    {
+      "id": "linkedin:urn:li:activity:7540683783591661568",
+      "title": "As 2026 comes to a close, the CDIE team at Kenyatta University is filled with gratitude. 💙",
+      "start": "2027-01-05",
+      "kind": "Event",
+      "link": "https://www.linkedin.com/feed/update/urn:li:activity:7540683783591661568/",
+      "image": "/linkedin/post-urn-li-activity-7540683783591661568.jpg"
     },
     {
       "id": "linkedin:urn:li:activity:7521838731704807426",
